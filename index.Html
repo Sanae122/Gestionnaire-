@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestionnaire d'Inscription</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>▣ Gestionnaire d'Inscription</h2>
+    <nav>
+        <a href="#">Accueil</a>
+        <a href="#activites">Activités</a>
+        <a href="#participants">Participants</a>
+    </nav>
+</header>
+
+<div class="container">
+
+    <div class="hero">
+        <h1>Inscrivez-vous à nos activités !</h1>
+        <p>Découvrez nos événements et inscrivez-vous facilement.</p>
+    </div>
+
+    <h3 id="activites">⭐ Nos Activités</h3>
+
+    <div class="activities">
+        <div class="activity" onclick="selectActivity('Festival du Film')">
+            🎬
+            <h4>Festival du Film</h4>
+            <p>12 Janvier 2027</p>
+            <span>Culture</span>
+        </div>
+
+        <div class="activity" onclick="selectActivity('Tournoi de Jeux')">
+            🏆
+            <h4>Tournoi de Jeux</h4>
+            <p>25 Janvier 2027</p>
+            <span>Sport</span>
+        </div>
+
+        <div class="activity" onclick="selectActivity('Concert Live')">
+            🎵
+            <h4>Concert Live</h4>
+            <p>02 Février 2027</p>
+            <span>Musique</span>
+        </div>
+    </div>
+
+    <div class="grid">
+
+        <div class="box">
+            <h3>🖊️ Formulaire d'inscription</h3>
+
+            <form id="form">
+                <label>Nom complet :</label>
+                <input type="text" id="nom" placeholder="Votre nom..." required>
+
+                <label>Age :</label>
+                <input type="number" id="age" placeholder="Votre âge..." required>
+
+                <label>Activité :</label>
+                <select id="activite">
+                    <option value="">Choisir une activité...</option>
+                    <option>Festival du Film</option>
+                    <option>Tournoi de Jeux</option>
+                    <option>Concert Live</option>
+                </select>
+
+                <button type="submit">✓ S'inscrire</button>
+            </form>
+        </div>
+
+        <div class="box">
+            <h3>⌕ Rechercher un participant</h3>
+            <input type="text" id="recherche"
+            placeholder="Entrez un nom...">
+        </div>
+
+    </div>
+
+    <div class="box" id="participants">
+        <h3>☰ Liste des inscriptions</h3>
+
+        <h2 id="total">0</h2>
+        <p>Inscription(s) au total</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Nom</th>
+                    <th>Age</th>
+                    <th>Activité</th>
+                    <th>Date</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="liste"></tbody>
+        </table>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>x
